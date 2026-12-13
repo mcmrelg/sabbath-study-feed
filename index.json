@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "updated": "2026-12-13T00:00:00Z",
+  "quarters": [
+    {
+      "id": "2026-q4-demo",
+      "title": {
+        "en": "Sample Quarter: Rest in Christ",
+        "fil": "Halimbawang Quarter: Kapahingahan kay Cristo",
+        "ceb": "Sampol nga Quarter: Pahulay kang Cristo",
+        "es": "Trimestre de muestra: Descanso en Cristo",
+        "ja": "サンプル期：キリストにある休息",
+        "zh": "示范季度：在基督里安息",
+        "ko": "예시 교과: 그리스도 안의 쉼"
+      },
+      "lessons": [
+        {
+          "id": "2026-q4-demo-01",
+          "number": 1,
+          "startDate": "2026-12-12",
+          "title": {
+            "en": "The Gift of Rest",
+            "fil": "Ang Kaloob na Kapahingahan",
+            "ceb": "Ang Gasa sa Pahulay",
+            "es": "El regalo del descanso",
+            "ja": "休息という贈り物",
+            "zh": "安息的恩赐",
+            "ko": "쉼이라는 선물"
+          },
+          "languages": ["en", "fil", "ceb", "es", "ja", "zh", "ko"],
+          "rev": 1
+        }
+      ]
+    }
+  ],
+  "notices": {
+    "en": "Scripture quotations marked KJV are from the King James Version (public domain). Scripture quotations marked NIV are taken from the Holy Bible, New International Version®, NIV®. Copyright © 1973, 1978, 1984, 2011 by Biblica, Inc.™ Used by permission. All rights reserved worldwide. The sample lesson was written for this app."
+  }
+}
