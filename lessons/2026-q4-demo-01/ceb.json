@@ -1,0 +1,122 @@
+{
+  "id": "2026-q4-demo-01",
+  "lang": "ceb",
+  "title": "Ang Gasa sa Pahulay",
+  "readings": "Genesis 2:1–3; Exodo 20:8–11; Deuteronomio 5:12–15; Marcos 2:23–28; Mateo 11:28–30; Hebreohanon 4:9–11.",
+  "memoryText": "mat11_28",
+  "refs": {
+    "gen2_2_3": "Genesis 2:2–3",
+    "exo20_8": "Exodo 20:8",
+    "exo20_11": "Exodo 20:11",
+    "deu5_15": "Deuteronomio 5:15",
+    "mrk2_27_28": "Marcos 2:27–28",
+    "luk4_16": "Lucas 4:16",
+    "mat11_28": "Mateo 11:28",
+    "mat11_29": "Mateo 11:29",
+    "heb4_9_10": "Hebreohanon 4:9–10",
+    "isa66_23": "Isaias 66:23"
+  },
+  "sabbath": {
+    "intro": [
+      "Paspas kaayo ang kinabuhi. Mobagting ang telepono, modaghan ang trabaho, ug bisan ang libre natong oras murag busy gihapon. Daghang tawo ang gikapoy dili lang sa lawas kondili pati sa kasingkasing.",
+      "Sukad pa sa unang semana sa kalibotan, gibutang na sa Dios ang ritmo sa pahulay sa panahon. Karong semanaha, atong tan-awon ang Igpapahulay isip usa ka gasa: usa ka adlaw nga nagpahinumdom kanato kon kinsa ang nagbuhat kanato, kinsa ang nagpagawas kanato sa pagkaulipon, ug kinsa ang nagdapit kanato nga mopahulay diha Kaniya.",
+      "(Kini usa ka sampol nga leksiyon nga gisulat aron ipakita kon unsaon paggamit ang app.)"
+    ]
+  },
+  "days": [
+    {
+      "title": "Pahulay nga Kauban sa Paglalang",
+      "texts": ["gen2_2_3"],
+      "summary": [
+        "Mipahulay ang Dios sa ikapitong adlaw, dili tungod kay gikapoy Siya, kondili aron mohatag og panig-ingnan.",
+        "Gipanalanginan Niya ang ikapitong adlaw ug gihimo kining balaan.",
+        "Ang pahulay kabahin na sa hingpit nga plano sa Dios sa wala pa ang sala."
+      ],
+      "body": [
+        { "p": "Basaha ang Genesis 2:2, 3. Ang semana sa paglalang wala matapos sa usa ka bag-ong binuhat kondili sa usa ka adlaw. Mihunong ang Dios, gipanalanginan, ug gilain ang ikapitong adlaw." },
+        { "q": "Nganong ang makagagahom nga Dios, nga dili gayod kapoyon, mipili nga mopahulay?" },
+        { "p": "Ang pahulay sa Dios dili pagbawi gikan sa kahuyang. Kini kalipay sa nahuman ug maayong buhat, ug pagdapit sa unang mga tawo nga moambit niana nga kalipay uban Kaniya. Ang unang tibuok adlaw nila ni Adan ug Eva usa ka adlaw sa pahulay uban sa ilang Magbubuhat." }
+      ],
+      "reflection": "Unsay mausab sa imong semana kon imong tan-awon ang pahulay isip gasa imbes nga nausik nga oras?"
+    },
+    {
+      "title": "Hinumdomi",
+      "texts": ["exo20_8", "exo20_11"],
+      "summary": [
+        "Ang ikaupat nga sugo nagsugod sa pulong nga “Hinumdomi.”",
+        "Nagtudlo kini balik sa Paglalang: gibuhat sa Dios ang tanan sulod sa unom ka adlaw ug mipahulay sa ikapito.",
+        "Ang pagbalaan sa Igpapahulay usa ka senemanang pahinumdom nga ang Dios mao ang atong Magbubuhat."
+      ],
+      "body": [
+        { "p": "Basaha ang Exodo 20:8–11. Sa tanang Napulo ka Sugo, kini lang ang nagsugod sa “Hinumdomi.” Dili bag-o ang Igpapahulay didto sa Sinai; gitawag sa Dios ang Iyang katawhan pagbalik sa butang nga Iyang gihatag sukad pa sa Paglalang." },
+        { "q": "Unsang rason ang gihatag sa bersikulo 11 alang sa pagbalaan sa Igpapahulay?" },
+        { "p": "Matag Igpapahulay, mohunong kita sa atong trabaho ug mahinumdom nga dili kita ang nagbuhat sa atong kaugalingon. Ang atong bili dili gikan sa atong mahimo kondili gikan sa Dios nga nagbuhat kanato." }
+      ],
+      "reflection": "Unsay makatabang kanimo nga mahinumdom sa Dios sulod sa usa ka busy nga semana?"
+    },
+    {
+      "title": "Pahulay isip Kagawasan",
+      "texts": ["deu5_15"],
+      "summary": [
+        "Sa Deuteronomio, mihatag si Moises og laing rason alang sa Igpapahulay: gipagawas sa Dios ang Israel gikan sa pagkaulipon.",
+        "Ang Igpapahulay nagsaulog sa Paglalang ug sa pagtubos.",
+        "Ang pahulay alang sa tanan: pamilya, mga trabahante, mga langyaw, ug bisan mga mananap."
+      ],
+      "body": [
+        { "p": "Basaha ang Deuteronomio 5:12–15. Sa dihang gisubli ni Moises ang sugo, gipahinumdoman niya ang katawhan nga sila kaniadto mga ulipon sa Ehipto. Ang ulipon walay adlaw nga pahulay. Ang gawasnong tawo aduna." },
+        { "q": "Sa unsang paagi gipakita sa Igpapahulay nga nagpakabana ang Dios sa mga huyang ug sa mga sobrang gipakapoy?" },
+        { "p": "Apil sa sugo ang mga sulugoon, mga langyaw, ug mga mananap. Sa mata sa Dios, walay usa nga trabahante lamang. Hangtod karon, ang Igpapahulay nagpahinumdom kanato nga si Jesus nagpagawas kanato sa tanang matang sa pagkaulipon, lakip ang sala." }
+      ],
+      "reflection": "Kinsa sa imong palibot ang nanginahanglan sa pahulay ug kagawasan nga imong nadawat?"
+    },
+    {
+      "title": "Gibuhat Alang Kanato",
+      "texts": ["mrk2_27_28", "luk4_16"],
+      "summary": [
+        "Si Jesus nagbalaan sa Igpapahulay; naandan Niya ang pagsimba niana nga adlaw.",
+        "Gitudlo Niya nga ang Igpapahulay gibuhat alang sa tawo, dili ang tawo alang sa Igpapahulay.",
+        "Si Jesus mao ang Ginoo sa Igpapahulay, busa Siya ang nagpakita kanato kon unsaon kini pagbalaan."
+      ],
+      "body": [
+        { "p": "Basaha ang Marcos 2:23–28 ug Lucas 4:16. Ang pipila ka relihiyosong lider naghimo sa Igpapahulay nga bug-at nga listahan sa mga lagda. Wala kuhaa ni Jesus ang Igpapahulay; gibalik Niya ang tinuod nga katuyoan niini." },
+        { "q": "Unsay gitudlo sa mga pulong ni Jesus sa Marcos 2:27, 28 bahin sa rason nganong gihatag sa Dios ang Igpapahulay?" },
+        { "p": "Kanunay nga nag-ayo si Jesus sa adlaw nga Igpapahulay. Gipakita Niya nga kini adlaw sa pagsimba, kaluoy, ug pagbuhat og maayo, usa ka adlaw nga magpaduol sa mga tawo ngadto sa Dios ug sa usag usa." }
+      ],
+      "reflection": "Unsaon nimo paghimo sa imong Igpapahulay nga panalangin sa uban karong semanaha?"
+    },
+    {
+      "title": "Pahulay kang Jesus",
+      "texts": ["mat11_28", "mat11_29", "heb4_9_10"],
+      "summary": [
+        "Gidapit ni Jesus ang tanang gikapoy ug nabug-atan nga moduol Kaniya.",
+        "Ang pinakalawom nga pahulay mao ang pagsalig Kaniya imbes sa atong kaugalingong paningkamot.",
+        "Ang senemanang Igpapahulay usa ka hulagway niini nga pahulay, ug adunay pahulay nga nagpabilin alang sa katawhan sa Dios."
+      ],
+      "body": [
+        { "p": "Basaha ang Mateo 11:28–30 ug Hebreohanon 4:9–11. Personal ang pagdapit ni Jesus: “Duol kamo Kanako.” Nagtanyag Siya og pahulay alang sa kalag, dili lang alang sa lawas." },
+        { "q": "Unsang mga palas-anon ang gihangyo ni Jesus nga imong dad-on Kaniya karon?" },
+        { "p": "Ang Hebreohanon nag-ingon nga adunay pahulay sa Igpapahulay nga nagpabilin alang sa katawhan sa Dios. Sama nga mipahulay ang Dios gikan sa Iyang buhat, mopahulay usab kita sa paningkamot nga luwason ang atong kaugalingon. Ang matag Igpapahulay usa ka senemanang pagbansay sa pagsalig sa nahimo na ni Jesus." }
+      ],
+      "reflection": "Unsa man ang hitsura sa tinuod nga pagpahulay kang Jesus niining Igpapahulay?"
+    }
+  ],
+  "friday": {
+    "furtherThought": [
+      "Ang Igpapahulay makita sa tibuok Bibliya: gikan sa Paglalang (Genesis 2), sa balaod didto sa Sinai (Exodo 20), sa kinabuhi ni Jesus (Lucas 4), ug bisan sa bag-ong yuta, diin “gikan sa usa ka Igpapahulay ngadto sa lain” ang tanang tawo moanhi aron mosimba sa Dios (Isaias 66:23).",
+      "Labaw pa kini sa usa ka adlaw nga walay trabaho. Kini usa ka senemanang tipanan uban sa Magbubuhat nga naglalang kanato, sa Manunubos nga nagpagawas kanato, ug sa Higala nga nagdapit kanato nga mopahulay diha Kaniya. Samtang nangandam ka niining Igpapahulay, isipa kini dili ingon nga lagda nga sundon kondili ingon nga gasa nga dawaton."
+    ],
+    "discussion": [
+      "Nganong lisod kaayo ang pagpahulay alang sa mga tawo karon? Unsaon pagtabang sa inyong klase o iglesia?",
+      "Sa unsang paagi ang Paglalang (Exodo 20) ug ang kagawasan gikan sa pagkaulipon (Deuteronomio 5) naghatag og kahulogan sa Igpapahulay?",
+      "Nag-ayo si Jesus sa Igpapahulay. Unsang matang sa “pagbuhat og maayo” ang haom sa espiritu niini nga adlaw?",
+      "Unsaon sa mga pamilya paghimo sa Igpapahulay nga kalipay alang sa mga bata ug kabatan-onan?"
+    ]
+  },
+  "insideStory": {
+    "title": "Dinhi Makita ang Sugilanon sa Misyon (Sampol)",
+    "body": [
+      "Kini usa ka pansamtang sulod nga nagpakita kon asa makita ang senemanang sugilanon sa misyon. Sa imong senemanang feed, dinhi makita ang Inside Story gikan sa gipasiugda nga natad sa misyon sa quarter.",
+      "Ang matag sugilanon nagpakita kon giunsa sa Dios paglihok pinaagi sa ordinaryong mga tawo sa tibuok kalibotan, ug kon giunsa pagtabang sa Halad sa Ikanapulog-tulo nga Igpapahulay sa pagpakaylap sa ebanghelyo."
+    ]
+  }
+}

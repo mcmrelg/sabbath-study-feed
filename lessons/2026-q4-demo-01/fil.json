@@ -1,0 +1,122 @@
+{
+  "id": "2026-q4-demo-01",
+  "lang": "fil",
+  "title": "Ang Kaloob na Kapahingahan",
+  "readings": "Genesis 2:1–3; Exodo 20:8–11; Deuteronomio 5:12–15; Marcos 2:23–28; Mateo 11:28–30; Hebreo 4:9–11.",
+  "memoryText": "mat11_28",
+  "refs": {
+    "gen2_2_3": "Genesis 2:2–3",
+    "exo20_8": "Exodo 20:8",
+    "exo20_11": "Exodo 20:11",
+    "deu5_15": "Deuteronomio 5:15",
+    "mrk2_27_28": "Marcos 2:27–28",
+    "luk4_16": "Lucas 4:16",
+    "mat11_28": "Mateo 11:28",
+    "mat11_29": "Mateo 11:29",
+    "heb4_9_10": "Hebreo 4:9–10",
+    "isa66_23": "Isaias 66:23"
+  },
+  "sabbath": {
+    "intro": [
+      "Mabilis ang takbo ng buhay. Tumutunog ang telepono, dumarami ang trabaho, at pati ang libreng oras ay parang abala. Maraming tao ang pagod hindi lang sa katawan kundi pati sa puso.",
+      "Mula pa sa unang linggo ng mundo, inilagay ng Diyos ang ritmo ng kapahingahan sa panahon. Sa linggong ito, titingnan natin ang Sabbath bilang isang kaloob: isang araw na nagpapaalala kung sino ang lumalang sa atin, sino ang nagpalaya sa atin, at sino ang nag-aanyaya sa ating magpahinga sa Kaniya.",
+      "(Ito ay halimbawang aralin na isinulat para ipakita kung paano gumagana ang app.)"
+    ]
+  },
+  "days": [
+    {
+      "title": "Kapahingahang Kasama sa Paglalang",
+      "texts": ["gen2_2_3"],
+      "summary": [
+        "Nagpahinga ang Diyos sa ikapitong araw, hindi dahil Siya ay pagod, kundi upang magbigay ng halimbawa.",
+        "Pinagpala Niya ang ikapitong araw at ginawa itong banal.",
+        "Bahagi na ng perpektong plano ng Diyos ang kapahingahan bago pa nagkaroon ng kasalanan."
+      ],
+      "body": [
+        { "p": "Basahin ang Genesis 2:2, 3. Nagtapos ang linggo ng paglalang hindi sa isang bagong nilalang kundi sa isang araw. Huminto ang Diyos, pinagpala, at ibinukod ang ikapitong araw." },
+        { "q": "Bakit pipiliing magpahinga ng makapangyarihang Diyos na hindi kailanman napapagod?" },
+        { "p": "Ang pahinga ng Diyos ay hindi pagbawi mula sa kahinaan. Ito ay kagalakan sa natapos at mabuting gawa, at paanyaya sa unang mga tao na makibahagi sa kagalakang iyon. Ang unang buong araw nina Adan at Eva ay araw ng pahinga kasama ang kanilang Manlalalang." }
+      ],
+      "reflection": "Ano ang magbabago sa iyong linggo kung titingnan mo ang pahinga bilang kaloob sa halip na nasayang na oras?"
+    },
+    {
+      "title": "Alalahanin",
+      "texts": ["exo20_8", "exo20_11"],
+      "summary": [
+        "Nagsisimula ang ikaapat na utos sa salitang “Alalahanin.”",
+        "Itinuturo nito ang Paglalang: ginawa ng Diyos ang lahat sa anim na araw at nagpahinga sa ikapito.",
+        "Ang pangingilin ng Sabbath ay lingguhang paalala na ang Diyos ang ating Manlalalang."
+      ],
+      "body": [
+        { "p": "Basahin ang Exodo 20:8–11. Sa lahat ng Sampung Utos, ito lamang ang nagsisimula sa “Alalahanin.” Hindi bago ang Sabbath sa Sinai; tinatawag ng Diyos ang Kaniyang bayan pabalik sa ibinigay Niya noong Paglalang." },
+        { "q": "Anong dahilan ang ibinibigay ng talatang 11 sa pangingilin ng Sabbath?" },
+        { "p": "Tuwing Sabbath, humihinto tayo sa ating gawain at inaalala na hindi natin nilalang ang ating sarili. Ang ating halaga ay hindi nagmumula sa ating nagagawa kundi sa Diyos na lumalang sa atin." }
+      ],
+      "reflection": "Ano ang tumutulong sa iyo na maalala ang Diyos sa isang abalang linggo?"
+    },
+    {
+      "title": "Kapahingahan Bilang Kalayaan",
+      "texts": ["deu5_15"],
+      "summary": [
+        "Sa Deuteronomio, nagbigay si Moises ng isa pang dahilan para sa Sabbath: pinalaya ng Diyos ang Israel mula sa pagkaalipin.",
+        "Ipinagdiriwang ng Sabbath ang Paglalang at ang pagtubos.",
+        "Ang pahinga ay para sa lahat: pamilya, manggagawa, dayuhan, at maging mga hayop."
+      ],
+      "body": [
+        { "p": "Basahin ang Deuteronomio 5:12–15. Nang ulitin ni Moises ang utos, ipinaalala niya sa bayan na sila ay naging alipin sa Ehipto. Ang alipin ay walang araw ng pahinga. Ang taong malaya ay mayroon." },
+        { "q": "Paano ipinapakita ng Sabbath na nagmamalasakit ang Diyos sa mahihina at sa labis na pinapagod?" },
+        { "p": "Kasama sa utos ang mga alipin, dayuhan, at mga hayop. Sa paningin ng Diyos, walang sinuman ang manggagawa lamang. Hanggang ngayon, ipinapaalala ng Sabbath na pinalalaya tayo ni Jesus sa lahat ng uri ng pagkaalipin, pati sa kasalanan." }
+      ],
+      "reflection": "Sino sa paligid mo ang nangangailangan ng pahinga at kalayaang natanggap mo?"
+    },
+    {
+      "title": "Ginawa Para sa Atin",
+      "texts": ["mrk2_27_28", "luk4_16"],
+      "summary": [
+        "Nangilin si Jesus ng Sabbath; kaugalian Niyang sumamba sa araw na iyon.",
+        "Itinuro Niya na ang Sabbath ay ginawa para sa tao, hindi ang tao para sa Sabbath.",
+        "Si Jesus ang Panginoon ng Sabbath, kaya Siya ang nagpapakita kung paano ito ipangingilin."
+      ],
+      "body": [
+        { "p": "Basahin ang Marcos 2:23–28 at Lucas 4:16. Ginawa ng ilang lider ng relihiyon ang Sabbath na isang mabigat na listahan ng mga patakaran. Hindi inalis ni Jesus ang Sabbath; ibinalik Niya ang tunay nitong layunin." },
+        { "q": "Ano ang itinuturo ng mga salita ni Jesus sa Marcos 2:27, 28 tungkol sa kung bakit ibinigay ng Diyos ang Sabbath?" },
+        { "p": "Madalas magpagaling si Jesus sa araw ng Sabbath. Ipinakita Niya na ito ay araw ng pagsamba, habag, at paggawa ng mabuti, isang araw upang ilapit ang mga tao sa Diyos at sa isa’t isa." }
+      ],
+      "reflection": "Paano magiging pagpapala sa ibang tao ang iyong Sabbath ngayong linggo?"
+    },
+    {
+      "title": "Kapahingahan kay Jesus",
+      "texts": ["mat11_28", "mat11_29", "heb4_9_10"],
+      "summary": [
+        "Inaanyayahan ni Jesus ang lahat ng pagod at nabibigatan na lumapit sa Kaniya.",
+        "Ang pinakamalalim na pahinga ay ang pagtitiwala sa Kaniya sa halip na sa sarili nating pagsisikap.",
+        "Ang lingguhang Sabbath ay larawan ng kapahingahang ito, at may kapahingahang nakalaan sa bayan ng Diyos."
+      ],
+      "body": [
+        { "p": "Basahin ang Mateo 11:28–30 at Hebreo 4:9–11. Personal ang paanyaya ni Jesus: “Lumapit kayo sa Akin.” Nag-aalok Siya ng pahinga para sa kaluluwa, hindi lang para sa katawan." },
+        { "q": "Anong mga pasanin ang hinihiling ni Jesus na dalhin mo sa Kaniya ngayon?" },
+        { "p": "Sinasabi ng Hebreo na may kapahingahang Sabbath na nakalaan sa bayan ng Diyos. Kung paanong nagpahinga ang Diyos sa Kaniyang gawa, nagpapahinga rin tayo sa pagsisikap na iligtas ang ating sarili. Ang bawat Sabbath ay lingguhang pagsasanay sa pagtitiwala sa nagawa na ni Jesus." }
+      ],
+      "reflection": "Ano ang hitsura ng tunay na pagpapahinga kay Jesus sa Sabbath na ito?"
+    }
+  ],
+  "friday": {
+    "furtherThought": [
+      "Makikita ang Sabbath sa buong Biblia: mula sa Paglalang (Genesis 2), sa kautusan sa Sinai (Exodo 20), sa buhay ni Jesus (Lucas 4), at maging sa bagong lupa, kung saan “mula sa isang Sabbath hanggang sa isang Sabbath” ay sasamba ang lahat ng tao sa Diyos (Isaias 66:23).",
+      "Higit pa ito sa araw ng pahinga sa trabaho. Ito ay lingguhang tipanan kasama ang Manlalalang na lumikha sa atin, ang Manunubos na nagpalaya sa atin, at ang Kaibigang nag-aanyaya sa ating magpahinga sa Kaniya. Sa paghahanda mo sa Sabbath na ito, isipin ito hindi bilang patakarang susundin kundi bilang kaloob na tatanggapin."
+    ],
+    "discussion": [
+      "Bakit napakahirap magpahinga para sa mga tao ngayon? Paano makatutulong ang inyong klase o iglesia?",
+      "Paano nagbibigay ng kahulugan sa Sabbath ang Paglalang (Exodo 20) at ang paglaya mula sa pagkaalipin (Deuteronomio 5)?",
+      "Nagpagaling si Jesus sa Sabbath. Anong uri ng “paggawa ng mabuti” ang angkop sa diwa ng araw na ito?",
+      "Paano gagawing kagalakan ng mga pamilya ang Sabbath para sa mga bata at kabataan?"
+    ]
+  },
+  "insideStory": {
+    "title": "Dito Lumalabas ang Kuwentong Misyon (Halimbawa)",
+    "body": [
+      "Ito ay pansamantalang nilalaman na nagpapakita kung saan lumalabas ang lingguhang kuwentong misyon. Sa iyong lingguhang feed, dito makikita ang Inside Story mula sa itinatampok na misyon ng quarter.",
+      "Ipinapakita ng bawat kuwento kung paano kumikilos ang Diyos sa pamamagitan ng mga karaniwang tao sa buong mundo, at kung paano nakatutulong ang Handog sa Ikalabintatlong Sabbath sa pagbabahagi ng ebanghelyo."
+    ]
+  }
+}

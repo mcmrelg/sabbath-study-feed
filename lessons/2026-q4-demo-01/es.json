@@ -1,0 +1,122 @@
+{
+  "id": "2026-q4-demo-01",
+  "lang": "es",
+  "title": "El regalo del descanso",
+  "readings": "Génesis 2:1–3; Éxodo 20:8–11; Deuteronomio 5:12–15; Marcos 2:23–28; Mateo 11:28–30; Hebreos 4:9–11.",
+  "memoryText": "mat11_28",
+  "refs": {
+    "gen2_2_3": "Génesis 2:2–3",
+    "exo20_8": "Éxodo 20:8",
+    "exo20_11": "Éxodo 20:11",
+    "deu5_15": "Deuteronomio 5:15",
+    "mrk2_27_28": "Marcos 2:27–28",
+    "luk4_16": "Lucas 4:16",
+    "mat11_28": "Mateo 11:28",
+    "mat11_29": "Mateo 11:29",
+    "heb4_9_10": "Hebreos 4:9–10",
+    "isa66_23": "Isaías 66:23"
+  },
+  "sabbath": {
+    "intro": [
+      "La vida va rápido. El teléfono suena, el trabajo se acumula y hasta el tiempo libre parece ocupado. Muchas personas están cansadas no solo en el cuerpo, sino también en el corazón.",
+      "Desde la primera semana del mundo, Dios incluyó un ritmo de descanso en el tiempo. Esta semana veremos el sábado como un regalo: un día que nos recuerda quién nos creó, quién nos liberó y quién nos invita a descansar en él.",
+      "(Esta es una lección de muestra escrita para mostrar cómo funciona la app.)"
+    ]
+  },
+  "days": [
+    {
+      "title": "Un descanso desde la Creación",
+      "texts": ["gen2_2_3"],
+      "summary": [
+        "Dios descansó el séptimo día, no porque estuviera cansado, sino para darnos un ejemplo.",
+        "Bendijo el séptimo día y lo santificó.",
+        "El descanso era parte del plan perfecto de Dios antes de que existiera el pecado."
+      ],
+      "body": [
+        { "p": "Lee Génesis 2:2 y 3. La semana de la Creación no termina con una nueva criatura, sino con un día. Dios se detuvo, bendijo y apartó el séptimo día." },
+        { "q": "¿Por qué un Dios todopoderoso, que nunca se cansa, elegiría descansar?" },
+        { "p": "El descanso de Dios no fue una recuperación de la debilidad. Fue el gozo por una obra terminada y buena, y una invitación a los primeros seres humanos a compartir ese gozo con él. El primer día completo de Adán y Eva fue un día de descanso con su Creador." }
+      ],
+      "reflection": "¿Qué cambiaría en tu semana si vieras el descanso como un regalo y no como tiempo perdido?"
+    },
+    {
+      "title": "Acuérdate",
+      "texts": ["exo20_8", "exo20_11"],
+      "summary": [
+        "El cuarto mandamiento comienza con la palabra “Acuérdate”.",
+        "Nos remite a la Creación: Dios hizo todo en seis días y descansó el séptimo.",
+        "Guardar el sábado es un recordatorio semanal de que Dios es nuestro Creador."
+      ],
+      "body": [
+        { "p": "Lee Éxodo 20:8 al 11. De los Diez Mandamientos, solo este comienza con “Acuérdate”. El sábado no era nuevo en el Sinaí; Dios llamaba a su pueblo a volver a algo que había dado en la Creación." },
+        { "q": "¿Qué razón da el versículo 11 para guardar el sábado?" },
+        { "p": "Cada sábado dejamos nuestro trabajo y recordamos que no nos hicimos a nosotros mismos. Nuestro valor no viene de lo que producimos, sino del Dios que nos creó." }
+      ],
+      "reflection": "¿Qué te ayuda a recordar a Dios durante una semana ocupada?"
+    },
+    {
+      "title": "Descanso que libera",
+      "texts": ["deu5_15"],
+      "summary": [
+        "En Deuteronomio, Moisés da otra razón para el sábado: Dios liberó a Israel de la esclavitud.",
+        "El sábado celebra tanto la Creación como la redención.",
+        "El descanso era para todos: la familia, los trabajadores, los extranjeros y hasta los animales."
+      ],
+      "body": [
+        { "p": "Lee Deuteronomio 5:12 al 15. Cuando Moisés repitió el mandamiento, recordó al pueblo que habían sido esclavos en Egipto. Los esclavos nunca tienen un día libre. Las personas libres, sí." },
+        { "q": "¿Cómo muestra el sábado que a Dios le importan los débiles y los agotados?" },
+        { "p": "El mandamiento incluía a siervos, extranjeros y animales. A los ojos de Dios, nadie es solo un trabajador. Hoy el sábado todavía nos recuerda que Jesús nos libera de toda esclavitud, incluido el pecado." }
+      ],
+      "reflection": "¿Quién a tu alrededor necesita el descanso y la libertad que tú has recibido?"
+    },
+    {
+      "title": "Hecho para nosotros",
+      "texts": ["mrk2_27_28", "luk4_16"],
+      "summary": [
+        "Jesús guardaba el sábado; era su costumbre adorar ese día.",
+        "Enseñó que el sábado fue hecho para el ser humano, y no el ser humano para el sábado.",
+        "Jesús es Señor del sábado, así que él nos muestra cómo guardarlo."
+      ],
+      "body": [
+        { "p": "Lee Marcos 2:23 al 28 y Lucas 4:16. Algunos líderes religiosos habían convertido el sábado en una pesada lista de reglas. Jesús no eliminó el sábado; le devolvió su verdadero propósito." },
+        { "q": "¿Qué enseñan las palabras de Jesús en Marcos 2:27 y 28 sobre por qué Dios nos dio el sábado?" },
+        { "p": "Jesús sanaba a menudo en sábado. Mostró que es un día de adoración, misericordia y hacer el bien, un día para acercar a las personas a Dios y unas a otras." }
+      ],
+      "reflection": "¿Cómo puede tu sábado ser una bendición para otra persona esta semana?"
+    },
+    {
+      "title": "Descanso en Jesús",
+      "texts": ["mat11_28", "mat11_29", "heb4_9_10"],
+      "summary": [
+        "Jesús invita a todos los cansados y cargados a venir a él.",
+        "El descanso más profundo es confiar en él y no en nuestros propios esfuerzos.",
+        "El sábado semanal es una imagen de ese descanso, y queda un reposo para el pueblo de Dios."
+      ],
+      "body": [
+        { "p": "Lee Mateo 11:28 al 30 y Hebreos 4:9 al 11. La invitación de Jesús es personal: “Vengan a mí”. Él ofrece descanso para el alma, no solo para el cuerpo." },
+        { "q": "¿Qué cargas te pide Jesús que le lleves hoy?" },
+        { "p": "Hebreos dice que queda un reposo sabático para el pueblo de Dios. Así como Dios reposó de su obra, nosotros dejamos de intentar salvarnos a nosotros mismos. Cada sábado es una práctica semanal de confiar en lo que Jesús ya hizo." }
+      ],
+      "reflection": "¿Cómo sería descansar de verdad en Jesús este sábado?"
+    }
+  ],
+  "friday": {
+    "furtherThought": [
+      "El sábado recorre toda la Biblia: desde la Creación (Génesis 2), la ley en el Sinaí (Éxodo 20) y la vida de Jesús (Lucas 4), hasta la Tierra Nueva, donde “de sábado en sábado” todos vendrán a adorar a Dios (Isaías 66:23).",
+      "Es más que un día libre. Es una cita semanal con el Creador que nos hizo, el Redentor que nos liberó y el Amigo que nos invita a descansar en él. Al prepararte para este sábado, piensa en él no como una regla que obedecer, sino como un regalo que recibir."
+    ],
+    "discussion": [
+      "¿Por qué es tan difícil descansar hoy en día? ¿Cómo pueden ayudar tu clase o tu iglesia?",
+      "¿Cómo dan sentido al sábado la Creación (Éxodo 20) y la liberación de la esclavitud (Deuteronomio 5)?",
+      "Jesús sanaba en sábado. ¿Qué formas de “hacer el bien” encajan con el espíritu de ese día?",
+      "¿Cómo pueden las familias hacer del sábado una alegría para niños y jóvenes?"
+    ]
+  },
+  "insideStory": {
+    "title": "Aquí aparece el relato misionero (muestra)",
+    "body": [
+      "Este es un contenido provisional que muestra dónde aparece el relato misionero semanal. En tu fuente semanal, esta sección contiene el relato de la misión destacada del trimestre.",
+      "Cada relato muestra cómo Dios obra por medio de personas comunes en todo el mundo, y cómo la Ofrenda del Decimotercer Sábado ayuda a compartir el evangelio."
+    ]
+  }
+}
