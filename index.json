@@ -1,13 +1,17 @@
 {
   "schema": 1,
-  "updated": "2026-12-14T00:00:00Z",
+  "updated": "2026-12-14T02:40:00Z",
   "quarters": [
     {
       "id": "2026-q4",
       "title": {
         "en": "The Gift of Prophecy",
         "fil": "Ang Kaloob ng Propesiya",
-        "ceb": "Ang Gasa sa Propesiya"
+        "ceb": "Ang Gasa sa Propesiya",
+        "es": "El don de profecía",
+        "ja": "預言の賜物",
+        "zh": "预言的恩赐",
+        "ko": "예언의 은사"
       },
       "lessons": [
         {
@@ -17,12 +21,14 @@
           "title": {
             "en": "End-time Prophetic Revelations",
             "fil": "Mga Pahayag ng Propesiya sa Huling Panahon",
-            "ceb": "Pagpadayag sa Propesiya sa Kataposang Panahon"
+            "ceb": "Pagpadayag sa Propesiya sa Kataposang Panahon",
+            "es": "Revelaciones proféticas del tiempo del fin",
+            "ja": "終末の預言的啓示",
+            "zh": "末时的预言启示",
+            "ko": "마지막 때의 예언적 계시"
           },
-          "languages": [
-            "en"
-          ],
-          "rev": 1
+          "languages": ["en", "fil", "ceb", "es", "ja", "zh", "ko"],
+          "rev": 2
         },
         {
           "id": "2026-q4-13",
@@ -31,12 +37,14 @@
           "title": {
             "en": "Blessings From the Prophetic Word",
             "fil": "Mga Pagpapala Mula sa Salita ng Propesiya",
-            "ceb": "Mga Panalangin gikan sa Pulong sa Propesiya"
+            "ceb": "Mga Panalangin gikan sa Pulong sa Propesiya",
+            "es": "Bendiciones de la palabra profética",
+            "ja": "預言のことばからの祝福",
+            "zh": "预言之道的福分",
+            "ko": "예언의 말씀이 주는 축복"
           },
-          "languages": [
-            "en"
-          ],
-          "rev": 1
+          "languages": ["en", "fil", "ceb", "es", "ja", "zh", "ko"],
+          "rev": 2
         }
       ]
     }
