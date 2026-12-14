@@ -1,39 +1,47 @@
 {
   "schema": 1,
-  "updated": "2026-12-13T00:00:00Z",
+  "updated": "2026-12-14T00:00:00Z",
   "quarters": [
     {
-      "id": "2026-q4-demo",
+      "id": "2026-q4",
       "title": {
-        "en": "Sample Quarter: Rest in Christ",
-        "fil": "Halimbawang Quarter: Kapahingahan kay Cristo",
-        "ceb": "Sampol nga Quarter: Pahulay kang Cristo",
-        "es": "Trimestre de muestra: Descanso en Cristo",
-        "ja": "サンプル期：キリストにある休息",
-        "zh": "示范季度：在基督里安息",
-        "ko": "예시 교과: 그리스도 안의 쉼"
+        "en": "The Gift of Prophecy",
+        "fil": "Ang Kaloob ng Propesiya",
+        "ceb": "Ang Gasa sa Propesiya"
       },
       "lessons": [
         {
-          "id": "2026-q4-demo-01",
-          "number": 1,
+          "id": "2026-q4-12",
+          "number": 12,
           "startDate": "2026-12-12",
           "title": {
-            "en": "The Gift of Rest",
-            "fil": "Ang Kaloob na Kapahingahan",
-            "ceb": "Ang Gasa sa Pahulay",
-            "es": "El regalo del descanso",
-            "ja": "休息という贈り物",
-            "zh": "安息的恩赐",
-            "ko": "쉼이라는 선물"
+            "en": "End-time Prophetic Revelations",
+            "fil": "Mga Pahayag ng Propesiya sa Huling Panahon",
+            "ceb": "Pagpadayag sa Propesiya sa Kataposang Panahon"
           },
-          "languages": ["en", "fil", "ceb", "es", "ja", "zh", "ko"],
+          "languages": [
+            "en"
+          ],
+          "rev": 1
+        },
+        {
+          "id": "2026-q4-13",
+          "number": 13,
+          "startDate": "2026-12-19",
+          "title": {
+            "en": "Blessings From the Prophetic Word",
+            "fil": "Mga Pagpapala Mula sa Salita ng Propesiya",
+            "ceb": "Mga Panalangin gikan sa Pulong sa Propesiya"
+          },
+          "languages": [
+            "en"
+          ],
           "rev": 1
         }
       ]
     }
   ],
   "notices": {
-    "en": "Scripture quotations marked KJV are from the King James Version (public domain). Scripture quotations marked NIV are taken from the Holy Bible, New International Version®, NIV®. Copyright © 1973, 1978, 1984, 2011 by Biblica, Inc.™ Used by permission. All rights reserved worldwide. The sample lesson was written for this app."
+    "en": "Scripture quotations are from the King James Version (public domain). The lessons were written for this app; they follow the weekly Sabbath School topics and Bible readings but are not the official Adult Bible Study Guide."
   }
 }
